@@ -1,0 +1,11 @@
+# requirements.txt - FIXED VERSION
+requests>=2.31.0
+feedparser>=6.0.10
+beautifulsoup4>=4.12.2
+pandas>=2.0.0
+openpyxl>=3.1.0
+python-dateutil>=2.8.2
+fake-useragent>=1.4.0
+lxml>=4.9.0
+concurrent-log-handler>=0.9.24
+apscheduler>=3.10.0

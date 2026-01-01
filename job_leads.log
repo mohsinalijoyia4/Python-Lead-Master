@@ -1,0 +1,49 @@
+2025-12-28 05:49:17,493 - utils - INFO - Starting JobLeadsMaster v4.0.0
+2025-12-28 05:49:17,503 - database - INFO - Database initialized: D:\New folder\python master leads\job_leads_master.db
+2025-12-28 05:49:17,504 - sources - INFO - Loaded 25 sources
+2025-12-28 05:49:17,550 - fetcher - WARNING - Proxy file not found: proxies.txt
+2025-12-28 05:49:17,551 - database - ERROR - Database error: no such column: params
+2025-12-28 05:49:17,552 - utils - ERROR - Fatal error in main execution: no such column: params
+2025-12-28 05:54:19,191 - utils - INFO - Starting JobLeadsMaster v4.0.0
+2025-12-28 05:54:19,192 - database - INFO - Database initialized at D:\New folder\python master leads\job_leads_master.db
+2025-12-28 05:54:19,192 - database - INFO - Database initialized at D:\New folder\python master leads\job_leads_master.db
+2025-12-28 05:54:19,193 - sources - INFO - Loaded 25 sources
+2025-12-28 05:54:19,193 - utils - ERROR - Fatal error: table sources has no column named category
+2025-12-28 05:55:40,185 - utils - INFO - Starting JobLeadsMaster v4.0.0
+2025-12-28 05:55:40,186 - database - INFO - Database initialized at D:\New folder\python master leads\job_leads_master.db
+2025-12-28 05:55:40,186 - sources - INFO - Loaded 25 sources
+2025-12-28 05:55:40,187 - database - INFO - Database initialized at D:\New folder\python master leads\job_leads_master.db
+2025-12-28 05:55:40,187 - database - INFO - Database initialized at D:\New folder\python master leads\job_leads_master.db
+2025-12-28 05:55:40,187 - sources - INFO - Selected 25 sources: Indeed, LinkedIn, Glassdoor, Monster, CareerBuilder...
+2025-12-28 05:55:40,205 - fetcher - INFO - Fetching from Indeed (rss)
+2025-12-28 05:55:40,206 - fetcher - INFO - Fetching from Glassdoor (rss)
+2025-12-28 05:55:40,206 - fetcher - INFO - Fetching from Monster (rss)
+2025-12-28 05:55:40,206 - fetcher - INFO - Fetching from CareerBuilder (rss)
+2025-12-28 05:55:40,206 - fetcher - INFO - Fetching from LinkedIn (rss)
+2025-12-28 05:55:40,206 - fetcher - INFO - Fetching from SimplyHired (rss)
+2025-12-28 05:55:40,206 - fetcher - INFO - Fetching from ZipRecruiter (rss)
+2025-12-28 05:55:40,207 - fetcher - INFO - Fetching from Dice (rss)
+2025-12-28 05:55:40,207 - fetcher - INFO - Fetching from AngelList (rss)
+2025-12-28 05:55:40,207 - fetcher - INFO - Fetching from StackOverflow (rss)
+2025-12-28 05:55:40,207 - fetcher - INFO - Fetching from GitHub (json)
+2025-12-28 05:55:40,207 - fetcher - INFO - Fetching from RemoteOK (rss)
+2025-12-28 05:55:40,207 - fetcher - INFO - Fetching from WeWorkRemotely (rss)
+2025-12-28 05:55:40,207 - fetcher - INFO - Fetching from Remote.co (rss)
+2025-12-28 05:55:40,208 - fetcher - INFO - Fetching from FlexJobs (rss)
+2025-12-28 05:55:40,208 - fetcher - INFO - Fetching from Upwork (rss)
+2025-12-28 05:55:40,208 - fetcher - INFO - Fetching from Freelancer (rss)
+2025-12-28 05:55:40,208 - fetcher - INFO - Fetching from PeoplePerHour (rss)
+2025-12-28 05:55:40,208 - fetcher - INFO - Fetching from Toptal (rss)
+2025-12-28 05:55:40,208 - fetcher - INFO - Fetching from Remotive (rss)
+2025-12-28 05:55:40,208 - fetcher - INFO - Fetching from Jobspresso (rss)
+2025-12-28 05:55:40,209 - fetcher - INFO - Fetching from WorkingNomads (json)
+2025-12-28 05:55:40,209 - fetcher - INFO - Fetching from SkipTheDrive (rss)
+2025-12-28 05:55:40,209 - fetcher - INFO - Fetching from VirtualVocations (rss)
+2025-12-28 05:55:40,209 - fetcher - INFO - Fetching from PowerToFly (rss)
+2025-12-28 05:55:40,990 - exporter - INFO - Created new Excel file: D:\New folder\python master leads\Job_Leads_Master.xlsx
+2025-12-28 05:55:40,990 - exporter - ERROR - Export failed: Execution failed on sql '
+                    SELECT * FROM jobs 
+                    WHERE is_new = 1 
+                    ORDER BY posted_date DESC, match_score DESC
+                    LIMIT ?
+                ': no such column: is_new
